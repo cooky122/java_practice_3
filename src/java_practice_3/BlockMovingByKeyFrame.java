@@ -1,4 +1,4 @@
-package java_pratice_3;
+package java_practice_3;
 
 import java.awt.BorderLayout;
 import java.awt.Color;
